@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-20T06:27:14Z",
+  "last_updated": "2026-11-23T06:37:51Z",
   "races": [
     {
       "id": "rrc-41871",
@@ -1778,7 +1778,7 @@
       "registration_start": "2026-09-11",
       "registration_deadline": "2026-10-30",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41885",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41894",
@@ -1805,7 +1805,7 @@
       "registration_start": "2026-08-10",
       "registration_deadline": "2026-11-20",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41894",
-      "status": "접수중"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41868",
@@ -1831,7 +1831,7 @@
       "registration_start": "2026-09-11",
       "registration_deadline": "2026-11-08",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41868",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41789",
@@ -1857,7 +1857,7 @@
       "registration_start": "2026-09-16",
       "registration_deadline": "2026-11-08",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41789",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41748",
@@ -1882,7 +1882,7 @@
       "registration_start": "2026-08-10",
       "registration_deadline": "2026-11-15",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41748",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41899",
@@ -1907,7 +1907,7 @@
       "registration_start": "2026-09-28",
       "registration_deadline": "2026-11-21",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41899",
-      "status": "접수중"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41673",
@@ -1933,7 +1933,7 @@
       "registration_start": "2026-07-08",
       "registration_deadline": "2026-11-07",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41673",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41865",
@@ -1959,7 +1959,7 @@
       "registration_start": "2026-09-01",
       "registration_deadline": "2026-10-21",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41865",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41925",
@@ -1984,7 +1984,7 @@
       "registration_start": "2026-10-15",
       "registration_deadline": "2026-11-05",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41925",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41972",
@@ -2012,7 +2012,7 @@
       "registration_start": "2026-11-01",
       "registration_deadline": "2026-11-20",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41972",
-      "status": "접수중"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41832",
@@ -2039,7 +2039,7 @@
       "registration_start": "2026-09-07",
       "registration_deadline": "2026-09-08",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41832",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41768",
@@ -2065,7 +2065,7 @@
       "registration_start": "2026-08-24",
       "registration_deadline": "2026-10-18",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41768",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41774",
@@ -2092,7 +2092,7 @@
       "registration_start": "2026-08-20",
       "registration_deadline": "2026-11-15",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41774",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41763",
@@ -2118,7 +2118,7 @@
       "registration_start": "2026-08-03",
       "registration_deadline": "2026-11-15",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41763",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41803",
@@ -2145,7 +2145,7 @@
       "registration_start": "2026-09-01",
       "registration_deadline": "2026-10-01",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41803",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41841",
@@ -2172,7 +2172,7 @@
       "registration_start": "2026-09-01",
       "registration_deadline": "2026-10-31",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41841",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41859",
@@ -2198,7 +2198,7 @@
       "registration_start": "2026-09-09",
       "registration_deadline": "2026-09-30",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41859",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41947",
@@ -2444,7 +2444,7 @@
       "date": "2026-11-29",
       "start_time": "07:30",
       "location": {
-        "address": "여의도공원 문화의마당",
+        "address": "신정교하부 육상트랙구장",
         "city": "서울",
         "province": "서울",
         "lat": null,
@@ -2463,7 +2463,7 @@
       "registration_start": "2026-07-31",
       "registration_deadline": "2026-11-22",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41759",
-      "status": "접수중"
+      "status": "접수마감"
     },
     {
       "id": "rrc-41807",
@@ -2567,7 +2567,7 @@
       "registration_start": "2026-10-26",
       "registration_deadline": "2026-11-20",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41941",
-      "status": "접수중"
+      "status": "접수마감"
     },
     {
       "id": "rrc-41911",
@@ -2726,7 +2726,7 @@
       "registration_start": "2026-09-22",
       "registration_deadline": "2026-11-22",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41888",
-      "status": "접수중"
+      "status": "접수마감"
     },
     {
       "id": "rrc-41923",
@@ -2806,7 +2806,7 @@
       "registration_start": "2026-08-14",
       "registration_deadline": "2026-11-20",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41802",
-      "status": "접수중"
+      "status": "접수마감"
     },
     {
       "id": "rrc-41744",
@@ -2881,7 +2881,7 @@
       },
       "registration_url": "http://www.youthrun.co.kr",
       "registration_start": "2026-09-09",
-      "registration_deadline": "2026-11-22",
+      "registration_deadline": "2026-12-01",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41860",
       "status": "접수중"
     },
@@ -3014,7 +3014,7 @@
       "registration_start": "2026-10-21",
       "registration_deadline": "2026-11-20",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41936",
-      "status": "접수중"
+      "status": "접수마감"
     },
     {
       "id": "rrc-41784",
