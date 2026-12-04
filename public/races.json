@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T20:46:44Z",
+  "last_updated": "2026-12-04T13:13:47Z",
   "races": [
     {
       "id": "rrc-41941",
@@ -264,31 +264,6 @@
       "registration_deadline": "2026-11-30",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41802",
       "status": "접수마감"
-    },
-    {
-      "id": "rrc-41744",
-      "name": "2026 대전보문산트레일",
-      "date": "2026-12-06",
-      "start_time": "09:00",
-      "location": {
-        "address": "오월드 주차장",
-        "city": "대전",
-        "province": "대전",
-        "lat": null,
-        "lng": null
-      },
-      "distances": [
-        "10K"
-      ],
-      "organizer": "명품/파브코리아",
-      "contact": {
-        "phone": "010-3526-9120"
-      },
-      "registration_url": "http://www.mtrailrun.kr/",
-      "registration_start": "2026-08-28",
-      "registration_deadline": "2026-12-05",
-      "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41744",
-      "status": "접수중"
     },
     {
       "id": "rrc-41710",
