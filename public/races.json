@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T10:24:56Z",
+  "last_updated": "2026-12-11T14:15:10Z",
   "races": [
     {
       "id": "rrc-41941",
@@ -502,31 +502,6 @@
       "registration_deadline": "2026-09-14",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41745",
       "status": "접수마감"
-    },
-    {
-      "id": "rrc-41642",
-      "name": "부산금정산성트레일",
-      "date": "2026-12-13",
-      "start_time": "09:00",
-      "location": {
-        "address": "금정산성공원",
-        "city": "부산",
-        "province": "부산",
-        "lat": null,
-        "lng": null
-      },
-      "distances": [
-        "10K"
-      ],
-      "organizer": "파브코리아/명품",
-      "contact": {
-        "phone": "010-3526-9120"
-      },
-      "registration_url": "http://www.mtrailrun.kr/",
-      "registration_start": "2026-08-15",
-      "registration_deadline": "2026-12-12",
-      "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41642",
-      "status": "접수중"
     },
     {
       "id": "rrc-41935",
