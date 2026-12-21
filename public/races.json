@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T04:36:38Z",
+  "last_updated": "2026-12-21T04:44:08Z",
   "races": [
     {
       "id": "rrc-41941",
@@ -554,7 +554,7 @@
       "registration_start": "2026-11-24",
       "registration_deadline": "2026-12-01",
       "source_url": "http://www.roadrun.co.kr/schedule/view.php?no=41994",
-      "status": "접수마감"
+      "status": "대회종료"
     },
     {
       "id": "rrc-41787",
